@@ -3,10 +3,10 @@
     {
       "name": "DFRobot_Edge101",
       "maintainer": "DFRobot DFRDuino",
-      "websiteURL": "http://www.DFRobot.com/",
+      "websiteURL": "https://www.dfrobot.com/",
       "email": "feng.yang@dfrobot.com",
       "help": {
-        "online": "https://www.dfrobot.com.cn/"
+        "online": "https://www.dfrobot.com/"
       },
       "platforms": [
         {
@@ -19,7 +19,7 @@
           "checksum": "SHA-256:5E52BD882FFA47974D7CC2853C144992B069B1B0E9410E2D6F29EC1A0F5091AE",
           "size": "63127969",
           "help": {
-            "online": ""
+            "online": "https://www.dfrobot.com/product-2934.html"
           },
           "boards": [
             {
@@ -64,7 +64,7 @@
           "checksum": "SHA-256:8874a1d6233395b0d94ae8c726778250e201828520d7d4787be4e7ce959ec386",
           "size": "64279153",
           "help": {
-            "online": ""
+            "online": "https://www.dfrobot.com/product-2934.html"
           },
           "boards": [
             {
